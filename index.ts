@@ -1,6 +1,5 @@
-console.log("git course")
-
+console.log("git playlist")
 for(let i=0;i<=5;i++)
 {
-    console.log("git");
+    console.log("github");
 }
